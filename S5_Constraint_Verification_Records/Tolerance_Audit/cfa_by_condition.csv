@@ -1,0 +1,6 @@
+﻿Log,Parsed_runs,Tolerance_pct,CFA_satisfied,CFA_total,CFA_pct
+DeepSeek-V4.1-Flash_Temperature_0.6_Experimental_Results_EN.csv,270,2,299,333,89.78979
+DeepSeek-V4.1-Flash_Temperature_0_Experimental_Results_EN.csv,270,2,293,333,87.98799
+DeepSeek-V4.1-Flash_Temperature_1_Experimental_Results_EN.csv,270,2,290,333,87.08709
+gpt-6.2-sol_Temperature_Not_specified_Experimental_Results_EN.csv,268,2,327,327,100.0
+qwen3.7-plus-2026-05-26_Temperature_0.6_Experimental_Results_EN.csv,270,2,278,333,83.48348
